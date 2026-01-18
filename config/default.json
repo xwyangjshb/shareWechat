@@ -1,0 +1,17 @@
+{
+  "vnc": {
+    "host": "127.0.0.1",
+    "port": 5900,
+    "password": "",
+    "path": ""
+  },
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0"
+  },
+  "auth": {
+    "enabled": false,
+    "username": "admin",
+    "password": "change_me"
+  }
+}

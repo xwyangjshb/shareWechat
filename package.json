@@ -1,0 +1,28 @@
+{
+  "name": "share-wechat",
+  "version": "1.0.0",
+  "description": "云端微信Web访问解决方案 - 基于VNC远程桌面",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wechat",
+    "remote-desktop",
+    "vnc",
+    "web"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0",
+    "rfb2": "^0.2.3",
+    "node-vnc": "^1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
